@@ -1,4 +1,3 @@
-wipp repo for oomf by nini
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=sweetwinee&color=3e3e3e&label=⠀𓉸⠀souls⠀" alt="prof views"/>
 </div>
@@ -42,4 +41,8 @@ wipp repo for oomf by nini
   <img src="https://files.catbox.moe/aicqpy.png" width="500"/>
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&duration=4000&pause=500&color=7D7D7D&center=true&width=435&lines=won't+you+die+tonight+for+love%3F;baby+join+me+in+death+.+." alt="Typing SVG" /></a>
   </details>
+</div>
+
+<div align="center">
+  repo made by @lcvesick ^^
 </div>
