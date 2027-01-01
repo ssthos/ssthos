@@ -8,7 +8,7 @@ wipp repo for oomf by nini
 <div align="center">
   <img src="https://files.catbox.moe/f3ksoo.png" width="400" />
   <br>
-  <strong>kya / kyo</strong> !! lesbian 𑄝੭ demigirl
+  <strong>kya / kyo</strong> !! minor 𑄝੭ demigirl
   <br>
   she &nbsp; 𓏼 &nbsp; them &nbsp; pronouns
   <br><br>
